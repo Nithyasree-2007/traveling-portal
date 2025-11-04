@@ -1,0 +1,18 @@
+body{
+   background-image:url("bg 4.jpg") ;
+   background-size: 100%;
+   background-repeat: no-repeat; 
+   background-attachment: fixed;
+}
+nav{
+    background-color: white;
+    height:45px;
+    position: sticky;
+    padding-top:2px;
+}
+li{
+    display: inline;
+    font-size: x-large;
+} 
+
+

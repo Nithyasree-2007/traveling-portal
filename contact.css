@@ -1,0 +1,56 @@
+body{
+   background-image:url("bg 6.jpg") ;
+   background-size: 100%;
+   background-repeat: no-repeat;
+   background-attachment: fixed;
+}
+nav{
+    background-color: black;
+    height:45px;
+    position: static;
+    padding-top:2px;
+}
+li{
+    display: inline;
+    font-size: x-large;
+}
+.one{
+    height: 710px;
+    width: 500px;
+}
+.two{
+    font-size: 220%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: burlywood;
+    text-align: center;
+    color: black;
+    margin-top: 650px;
+    border: transparent;
+    border: 2px solid;
+    width: 50%;
+    margin: 50px auto;
+    border-radius: 10px;
+   
+}
+.three{
+    font-size: 220%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: burlywood;
+    text-align: center;
+    color: black;
+    margin-top: 650px;
+    border: transparent;
+    border: 2px solid;
+    width: 50%;
+    margin: 50px auto;
+    border-radius: 10px;
+}
+.star{
+    height:370px;
+    width:600px;
+    background-color: lightgreen;
+    margin-left: 520px;
+    border-radius: 30px;
+    border-color: black;
+    border-width: 30px;
+}

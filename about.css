@@ -1,0 +1,46 @@
+body{
+   background-image:url("bg 2.jpg") ;
+   background-size: 100%;
+   background-repeat: no-repeat;
+   background-attachment: fixed;
+}
+nav{
+    background-color: white;
+    height:45px;
+    position: static;
+    padding-top:2px;
+}
+.one{
+    display: inline;
+    font-size: x-large;
+}
+/* .one{ 
+    height:40px;
+    background-color: azure;
+} */
+.two{
+    height:280px;
+    background-color: bisque;
+    border-radius: 30px;
+}
+.three{ 
+    display: inline;
+    font-size: x-large;
+    
+}
+.four{
+    height:280px;
+    background-color: darksalmon;
+    border-radius: 30px;
+
+}
+.five{
+     display: inline;
+    font-size: x-large;
+
+}
+.six{
+    height:280px;
+    background-color:palegreen ;
+    border-radius: 30px;
+}

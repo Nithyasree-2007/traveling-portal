@@ -1,0 +1,18 @@
+body{
+    background-image: url("bg 7.jpg");
+    background-size: 120%;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+div{
+    border-color: azure;
+    border-width: 3px;
+    border-radius: 15px;
+    border-style: solid;
+    height: 700px;
+    width: 500px;
+    padding-left: 320px;
+    margin-left:330px;
+    padding-top:20px;
+    font-size: large;
+}
